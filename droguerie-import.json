@@ -1,0 +1,288 @@
+{
+  "dp_products": [
+    {
+      "id": "imp_p0",
+      "name": "Charnières Acier 100mm x5",
+      "barcode": "6111234567899",
+      "category": "Quincaillerie",
+      "brand": "",
+      "unit": "sachet",
+      "price": 40,
+      "cost": 25,
+      "stock": 78,
+      "minStock": 20
+    },
+    {
+      "id": "imp_p1",
+      "name": "Cheville Plastique 8mm x100",
+      "barcode": "6111234567893",
+      "category": "Visserie",
+      "brand": "",
+      "unit": "boîte",
+      "price": 18,
+      "cost": 12,
+      "stock": 198,
+      "minStock": 50
+    },
+    {
+      "id": "imp_p2",
+      "name": "Colle PVC 250ml",
+      "barcode": "6111234567897",
+      "category": "Produits Chimiques",
+      "brand": "",
+      "unit": "flacon",
+      "price": 42,
+      "cost": 28,
+      "stock": 39,
+      "minStock": 10
+    },
+    {
+      "id": "imp_p3",
+      "name": "Câble Électrique 2.5mm² x10m",
+      "barcode": "6111234567902",
+      "category": "Électricité",
+      "brand": "",
+      "unit": "rouleau",
+      "price": 85,
+      "cost": 55,
+      "stock": 34,
+      "minStock": 8
+    },
+    {
+      "id": "imp_p4",
+      "name": "Diluant Cellulosique 1L",
+      "barcode": "6111234567896",
+      "category": "Produits Chimiques",
+      "brand": "",
+      "unit": "litre",
+      "price": 35,
+      "cost": 22,
+      "stock": 60,
+      "minStock": 15
+    },
+    {
+      "id": "imp_p5",
+      "name": "Disjoncteur 20A Bipolaire",
+      "barcode": "6111234567903",
+      "category": "Électricité",
+      "brand": "",
+      "unit": "pce",
+      "price": 62,
+      "cost": 38,
+      "stock": 38,
+      "minStock": 10
+    },
+    {
+      "id": "imp_p6",
+      "name": "Marteau de Charpentier 500g",
+      "barcode": "6111234567894",
+      "category": "Outils",
+      "brand": "",
+      "unit": "pce",
+      "price": 75,
+      "cost": 45,
+      "stock": 29,
+      "minStock": 5
+    },
+    {
+      "id": "imp_p7",
+      "name": "Niveau à Bulle Aluminium 60cm",
+      "barcode": "6111234567906",
+      "category": "Outils",
+      "brand": "",
+      "unit": "pce",
+      "price": 88,
+      "cost": 55,
+      "stock": 19,
+      "minStock": 4
+    },
+    {
+      "id": "imp_p8",
+      "name": "Panneau MDF 15mm 244x122cm",
+      "barcode": "6111234567904",
+      "category": "Bois & Panneaux",
+      "brand": "",
+      "unit": "panneau",
+      "price": 130,
+      "cost": 85,
+      "stock": 24,
+      "minStock": 5
+    },
+    {
+      "id": "imp_p9",
+      "name": "Peinture Façade Grise 15L",
+      "barcode": "6111234567891",
+      "category": "Peinture",
+      "brand": "",
+      "unit": "seau",
+      "price": 210,
+      "cost": 145,
+      "stock": 20,
+      "minStock": 5
+    },
+    {
+      "id": "imp_p10",
+      "name": "Peinture Murale Blanche 10L",
+      "barcode": "6111234567890",
+      "category": "Peinture",
+      "brand": "",
+      "unit": "seau",
+      "price": 125,
+      "cost": 85,
+      "stock": 44,
+      "minStock": 10
+    },
+    {
+      "id": "imp_p11",
+      "name": "Perceuse Visseuse sans fils Bosch GSB 18V-50",
+      "barcode": "6111234567905",
+      "category": "Peinture",
+      "brand": "",
+      "unit": "litre",
+      "price": 55,
+      "cost": 35,
+      "stock": 28,
+      "minStock": 8
+    },
+    {
+      "id": "imp_p12",
+      "name": "Perceuse Électrique 800W",
+      "barcode": "6111234567895",
+      "category": "Outils",
+      "brand": "",
+      "unit": "pce",
+      "price": 420,
+      "cost": 280,
+      "stock": 10,
+      "minStock": 3
+    },
+    {
+      "id": "imp_p13",
+      "name": "Robinet Mélangeur Évier",
+      "barcode": "6111234567901",
+      "category": "Plomberie",
+      "brand": "",
+      "unit": "pce",
+      "price": 145,
+      "cost": 95,
+      "stock": 15,
+      "minStock": 4
+    },
+    {
+      "id": "imp_p14",
+      "name": "Serrure de Porte 3 Points",
+      "barcode": "6111234567898",
+      "category": "Quincaillerie",
+      "brand": "",
+      "unit": "pce",
+      "price": 275,
+      "cost": 185,
+      "stock": 13,
+      "minStock": 3
+    },
+    {
+      "id": "imp_p15",
+      "name": "Tuyau PVC 32mm x3m",
+      "barcode": "6111234567900",
+      "category": "Plomberie",
+      "brand": "",
+      "unit": "barre",
+      "price": 52,
+      "cost": 32,
+      "stock": 50,
+      "minStock": 10
+    },
+    {
+      "id": "imp_p16",
+      "name": "Vis Bois 4x40 Boîte 200pcs",
+      "barcode": "6111234567892",
+      "category": "Visserie",
+      "brand": "",
+      "unit": "boîte",
+      "price": 28,
+      "cost": 18,
+      "stock": 149,
+      "minStock": 30
+    },
+    {
+      "id": "imp_p17",
+      "name": "doliprane",
+      "barcode": "6118000040972",
+      "category": "Plomberie",
+      "brand": "",
+      "unit": "boîte",
+      "price": 90,
+      "cost": 55,
+      "stock": 100,
+      "minStock": 5
+    }
+  ],
+  "dp_clients": [
+    {
+      "id": "imp_c0",
+      "name": "Ahmed Benali",
+      "phone": "+212 662 345 678",
+      "credit": 0,
+      "totalSpent": 0,
+      "points": 0
+    },
+    {
+      "id": "imp_c1",
+      "name": "Entreprise Al Bina",
+      "phone": "+212 664 567 890",
+      "credit": 0,
+      "totalSpent": 0,
+      "points": 0
+    },
+    {
+      "id": "imp_c2",
+      "name": "Hafida Ouali",
+      "phone": "+212 665 678 901",
+      "credit": 0,
+      "totalSpent": 0,
+      "points": 0
+    },
+    {
+      "id": "imp_c3",
+      "name": "Karim Tazi",
+      "phone": "+212 663 456 789",
+      "credit": 0,
+      "totalSpent": 0,
+      "points": 0
+    },
+    {
+      "id": "imp_c4",
+      "name": "Société BTP Construct",
+      "phone": "+212 661 234 567",
+      "credit": 0,
+      "totalSpent": 0,
+      "points": 0
+    }
+  ],
+  "dp_suppliers": [
+    {
+      "id": "imp_s0",
+      "name": "Al Mouhit Outillage",
+      "phone": "+212 535 789 012",
+      "address": "Fès",
+      "balance": 0,
+      "totalPurchased": 0
+    },
+    {
+      "id": "imp_s1",
+      "name": "Colorex Maroc",
+      "phone": "+212 522 456 789",
+      "address": "Casablanca",
+      "balance": 0,
+      "totalPurchased": 0
+    },
+    {
+      "id": "imp_s2",
+      "name": "Sodifix Distribution",
+      "phone": "+212 522 567 890",
+      "address": "Casablanca",
+      "balance": 0,
+      "totalPurchased": 0
+    }
+  ]
+}
